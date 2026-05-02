@@ -79,7 +79,7 @@ Postman • JIRA • TestRail • Logging & Monitoring • Integrating AI (Claud
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=inessaGit&show_icons=true&count_private=true&theme=radical)
+![GitHub Stats](https://github-readme-stats-alpha-beryl-yld3i2l6m6.vercel.app/api?username=inessaGit&show_icons=true&count_private=true&theme=radical)
 
 ---
 
